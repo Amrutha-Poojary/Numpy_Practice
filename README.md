@@ -1,2 +1,13 @@
 # Numpy_Practice
-Practiced NumPy basics such as creating arrays, indexing, slicing, and performing mathematical operations for efficient data handling
+
+This repository contains my practice with **NumPy**, a fundamental Python library for numerical computing.
+
+## 📌 Topics Covered
+- Installing and importing NumPy
+- Creating arrays
+- Exploring dimensions and shapes
+- Array indexing and slicing
+- Mathematical operations on arrays
+- Reshaping and broadcasting
+
+
